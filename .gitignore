@@ -1,0 +1,11 @@
+node_modules/
+frontend/dist/
+data/products.json
+**/products-*.tmp
+*.exe
+.cache/
+*.log
+.env
+playwright-report/
+test-results/
+*.tsbuildinfo

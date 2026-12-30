@@ -1,0 +1,139 @@
+[
+  {
+    "file": "groceries",
+    "title": "Vegetable",
+    "commons": "Marketvegetables.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Marketvegetables.jpg/960px-Marketvegetables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Marketvegetables.jpg",
+    "author": "Jasper Greek Golangco",
+    "license": "Copyrighted free use"
+  },
+  {
+    "file": "milk",
+    "title": "Milk",
+    "commons": "Glass_of_Milk_(33657535532).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Glass_of_Milk_%2833657535532%29.jpg/960px-Glass_of_Milk_%2833657535532%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Glass_of_Milk_(33657535532).jpg",
+    "author": "NIAID",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "file": "eggs",
+    "title": "Eggs as food",
+    "commons": "Egg cartons with chicken eggs 01.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Egg_cartons_with_chicken_eggs_01.jpg/960px-Egg_cartons_with_chicken_eggs_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Egg_cartons_with_chicken_eggs_01.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "file": "cucumber",
+    "title": "Cucumber",
+    "commons": "ARS_cucumber.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/ARS_cucumber.jpg/960px-ARS_cucumber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg",
+    "author": "Stephen Ausmus, USDA ARS",
+    "license": "Public domain"
+  },
+  {
+    "file": "tomatoes",
+    "title": "Tomato",
+    "commons": "Tomato_je.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Tomato_je.jpg/960px-Tomato_je.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
+    "author": "Softeis",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "file": "flour",
+    "title": "Flour",
+    "commons": "Wheat flour.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Wheat_flour.jpg/960px-Wheat_flour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Wheat_flour.jpg",
+    "author": "Oliwier Brzezinski",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "file": "bread",
+    "title": "Bread",
+    "commons": "Korb_mit_Brötchen.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Korb_mit_Br%C3%B6tchen.JPG/960px-Korb_mit_Br%C3%B6tchen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG",
+    "author": "3268zauber",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "file": "cottage-cheese",
+    "title": "Cottage cheese",
+    "commons": "Cottagecheese200px.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Cottagecheese200px.jpg/960px-Cottagecheese200px.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Cottagecheese200px.jpg",
+    "author": "FASTILY (TALK)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "file": "avocado",
+    "title": "Avocado",
+    "commons": "Avocado - single and halved.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Avocado_-_single_and_halved.jpg/960px-Avocado_-_single_and_halved.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Avocado_-_single_and_halved.jpg",
+    "author": "Splintercell10",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "file": "pancakes",
+    "title": "Crêpe",
+    "commons": "Crepes_dsc07085.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Crepes_dsc07085.jpg/960px-Crepes_dsc07085.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg",
+    "author": "David Monniaux",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "file": "omelette",
+    "title": "Omelette",
+    "commons": "FoodOmelete.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/FoodOmelete.jpg/960px-FoodOmelete.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:FoodOmelete.jpg",
+    "author": "Renee Comet (photographer)",
+    "license": "Public domain"
+  },
+  {
+    "file": "salad",
+    "title": "Salad",
+    "commons": "Tomato and cucumber salad.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tomato_and_cucumber_salad.jpg/960px-Tomato_and_cucumber_salad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomato_and_cucumber_salad.jpg",
+    "author": "Horacio Cambeiro",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "file": "toast",
+    "title": "Avocado toast",
+    "commons": "Avocado_toast_at_Voyager_Espresso_(33134505776).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Avocado_toast_at_Voyager_Espresso_%2833134505776%29.jpg/960px-Avocado_toast_at_Voyager_Espresso_%2833134505776%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Avocado_toast_at_Voyager_Espresso_(33134505776).jpg",
+    "author": "Bex Walton from London, England",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "file": "bowl",
+    "title": "Buddha bowl",
+    "commons": "BuddhaBowlLot.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/BuddhaBowlLot.jpg/960px-BuddhaBowlLot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:BuddhaBowlLot.jpg",
+    "author": "PizzaMan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+]

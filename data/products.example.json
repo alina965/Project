@@ -1,0 +1,21 @@
+[
+  {
+    "id": "example-eggs",
+    "name": "Яйца",
+    "description": "Тестовая упаковка, 10 шт.",
+    "expiresAt": "2099-12-31"
+  },
+  {
+    "id": "example-flour",
+    "name": "Мука",
+    "description": "Тестовая упаковка, 1 кг",
+    "expiresAt": "2099-12-31"
+  },
+  {
+    "id": "example-milk",
+    "name": "Молоко",
+    "description": "Тестовая упаковка, 1 л",
+    "expiresAt": "2099-12-31",
+    "gtin": "04601234567893"
+  }
+]
